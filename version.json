@@ -1,6 +1,7 @@
 {
-  "version_code": 7,
-  "version_name": "1.0.6",
-  "download_url": "https://github.com/Ken56266325/Appli/releases/download/v1.0.6/k_Free_V1.0.6.apk",
-  "sha256": "EDC5066D8F4D650596911F7E3803A169E891743EDCDBE9D9C9F7D64ADA277DD5"
+  "version_code": 9,
+  "version_name": "1.0.8",
+  "download_url": "https://github.com/Ken56266325/Appli/releases/download/v1.0.8/k_Free_V1.0.8.apk",
+  "sha256": "4D92676F3E6CBBAA67000228B6F568BF5F29B2D718F502979723758DE62EF4D7",
+  "force": false
 }
